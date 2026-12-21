@@ -1,0 +1,33 @@
+# Бинарники и артефакты сборки C
+*.o
+*.a
+*.so
+*.out
+tests/bin_unit
+tests/bin_bench
+
+# Результаты бенчмарков и графики (пересобираются через make bench / make plots)
+tests/results/
+tests/plots/
+
+# Сгенерированная документация Doxygen (пересобирается через make docs)
+docs/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Отладка и дампы памяти
+core
+core.*
+vgcore.*
+
+# Редакторы, LSP и временные файлы
+.vscode/
+.cache/
+compile_commands.json
+*.swp
+*.swo
+*~

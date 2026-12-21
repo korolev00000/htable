@@ -1,0 +1,43 @@
+# Основные параметры проекта
+PROJECT_NAME           = "htable"
+PROJECT_BRIEF          = "Библиотека хеш-таблиц с различными способами разрешения коллизий"
+OUTPUT_DIRECTORY       = docs
+OUTPUT_LANGUAGE        = Russian
+INPUT_ENCODING         = UTF-8
+
+# Настройки для языка C
+OPTIMIZE_OUTPUT_FOR_C  = YES
+EXTRACT_ALL            = YES
+EXTRACT_STATIC         = NO
+
+# Входные файлы (только include и src)
+INPUT                  = include src
+FILE_PATTERNS          = *.h *.c
+RECURSIVE              = YES
+STRIP_FROM_PATH        = .
+
+# Отображение исходного кода и предупреждения
+SOURCE_BROWSER         = YES
+LATEX_SOURCE_CODE      = NO
+QUIET                  = YES
+WARNINGS               = YES
+WARN_IF_UNDOCUMENTED   = YES
+WARN_IF_DOC_ERROR      = YES
+
+# HTML-документация
+GENERATE_HTML          = YES
+HTML_OUTPUT            = html
+GENERATE_TREEVIEW      = YES
+
+# LaTeX / PDF-документация
+GENERATE_LATEX         = YES
+LATEX_OUTPUT           = latex
+USE_PDFLATEX           = YES
+PDF_HYPERLINKS         = YES
+COMPACT_LATEX          = YES
+PAPER_TYPE             = a4
+
+# Графы зависимостей (Graphviz)
+HAVE_DOT               = YES
+INCLUDE_GRAPH          = YES
+INCLUDED_BY_GRAPH      = YES
